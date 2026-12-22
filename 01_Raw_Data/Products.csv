@@ -1,0 +1,501 @@
+﻿ProductID,ProductName,Category,Subcategory,Brand,SupplierID,UnitCostINR,ListPriceINR,ReorderPoint,ProductStatus
+PR0001,Nova Smartphone Model 001,Electronics,Smartphone,Nova,SP029,2773.52,3763.01,13,Active
+PR0002,Nova Mixer Grinder Model 002,Home Appliances,Mixer Grinder,Nova,SP024,1926.45,3143.27,9,Active
+PR0003,Nova T-Shirt Model 003,Fashion,T-Shirt,Nova,SP017,1102.93,1553.2,9,Active
+PR0004,Nova Water Bottle Model 004,Lifestyle,Water Bottle,Nova,SP023,783.23,1022.62,27,Active
+PR0005,Nova Keyboard Model 005,Computing,Keyboard,Nova,SP020,2702.46,4440.14,23,Active
+PR0006,Nova Earbuds Model 006,Electronics,Earbuds,Nova,SP026,5229.19,6905.54,15,Active
+PR0007,Nova Air Fryer Model 007,Home Appliances,Air Fryer,Nova,SP015,4786.02,6660.12,22,Active
+PR0008,Nova Jeans Model 008,Fashion,Jeans,Nova,SP002,1523.8,2541.33,15,Active
+PR0009,Nova Travel Bag Model 009,Lifestyle,Travel Bag,Nova,SP022,1343.28,2136.51,14,Active
+PR0010,Nova Mouse Model 010,Computing,Mouse,Nova,SP005,1457.32,1796.93,17,Active
+PR0011,Nova Bluetooth Speaker Model 011,Electronics,Bluetooth Speaker,Nova,SP026,7744.81,12961.16,8,Active
+PR0012,Nova Electric Kettle Model 012,Home Appliances,Electric Kettle,Nova,SP014,3439.25,5346.29,20,Active
+PR0013,Nova Jacket Model 013,Fashion,Jacket,Nova,SP002,1223.61,1807.6,29,Active
+PR0014,Nova Desk Lamp Model 014,Lifestyle,Desk Lamp,Nova,SP004,1096.85,1638.66,9,Active
+PR0015,Nova Monitor Model 015,Computing,Monitor,Nova,SP006,3334.79,4390.77,29,Active
+PR0016,Nova Smartwatch Model 016,Electronics,Smartwatch,Nova,SP020,5943.74,7920.27,8,Active
+PR0017,Nova Vacuum Cleaner Model 017,Home Appliances,Vacuum Cleaner,Nova,SP014,2795.86,4431.64,11,Active
+PR0018,Nova Sneakers Model 018,Fashion,Sneakers,Nova,SP019,1804.37,3128.34,13,Active
+PR0019,Nova Fitness Mat Model 019,Lifestyle,Fitness Mat,Nova,SP006,698.03,1045.53,14,Active
+PR0020,Nova Webcam Model 020,Computing,Webcam,Nova,SP030,1860.74,2322.38,19,Active
+PR0021,Nova Power Bank Model 021,Electronics,Power Bank,Nova,SP026,8683.52,14737.29,17,Active
+PR0022,Nova Induction Cooktop Model 022,Home Appliances,Induction Cooktop,Nova,SP026,4240.38,5648.84,24,Discontinued
+PR0023,Nova Backpack Model 023,Fashion,Backpack,Nova,SP003,1586.92,2683.66,11,Active
+PR0024,Nova Sunglasses Model 024,Lifestyle,Sunglasses,Nova,SP002,1421.61,2199.51,9,Active
+PR0025,Nova USB Hub Model 025,Computing,USB Hub,Nova,SP030,3113.3,4744.14,11,Active
+PR0026,Astra Smartphone Model 026,Electronics,Smartphone,Astra,SP014,6095.87,10207.14,15,Active
+PR0027,Astra Mixer Grinder Model 027,Home Appliances,Mixer Grinder,Astra,SP009,4056.3,5591.68,18,Active
+PR0028,Astra T-Shirt Model 028,Fashion,T-Shirt,Astra,SP011,1193.41,1616.85,25,Active
+PR0029,Astra Water Bottle Model 029,Lifestyle,Water Bottle,Astra,SP010,713.83,1055.41,15,Active
+PR0030,Astra Keyboard Model 030,Computing,Keyboard,Astra,SP022,2647.14,3620.69,22,Active
+PR0031,Astra Earbuds Model 031,Electronics,Earbuds,Astra,SP015,7469.34,9296.61,18,Active
+PR0032,Astra Air Fryer Model 032,Home Appliances,Air Fryer,Astra,SP009,5215.65,6686.49,30,Discontinued
+PR0033,Astra Jeans Model 033,Fashion,Jeans,Astra,SP028,1132.29,1965.34,21,Active
+PR0034,Astra Travel Bag Model 034,Lifestyle,Travel Bag,Astra,SP004,1326.72,2170.8,10,Active
+PR0035,Astra Mouse Model 035,Computing,Mouse,Astra,SP030,3414.58,5544.6,26,Active
+PR0036,Astra Bluetooth Speaker Model 036,Electronics,Bluetooth Speaker,Astra,SP017,8194.27,13725.82,11,Active
+PR0037,Astra Electric Kettle Model 037,Home Appliances,Electric Kettle,Astra,SP003,6283.83,9356.06,19,Discontinued
+PR0038,Astra Jacket Model 038,Fashion,Jacket,Astra,SP018,979.12,1673.96,23,Active
+PR0039,Astra Desk Lamp Model 039,Lifestyle,Desk Lamp,Astra,SP017,1375.58,2371.78,11,Active
+PR0040,Astra Monitor Model 040,Computing,Monitor,Astra,SP027,1898.98,2942.27,16,Active
+PR0041,Astra Smartwatch Model 041,Electronics,Smartwatch,Astra,SP027,8368.66,10921.63,8,Active
+PR0042,Astra Vacuum Cleaner Model 042,Home Appliances,Vacuum Cleaner,Astra,SP007,1693.98,2780.19,24,Active
+PR0043,Astra Sneakers Model 043,Fashion,Sneakers,Astra,SP016,876.74,1346.32,11,Active
+PR0044,Astra Fitness Mat Model 044,Lifestyle,Fitness Mat,Astra,SP003,662.76,931.05,29,Active
+PR0045,Astra Webcam Model 045,Computing,Webcam,Astra,SP015,3878.71,5077.69,24,Active
+PR0046,Astra Power Bank Model 046,Electronics,Power Bank,Astra,SP009,4921.67,8041.24,17,Active
+PR0047,Astra Induction Cooktop Model 047,Home Appliances,Induction Cooktop,Astra,SP027,2030.89,2751.27,26,Active
+PR0048,Astra Backpack Model 048,Fashion,Backpack,Astra,SP021,1922.78,2585.41,29,Discontinued
+PR0049,Astra Sunglasses Model 049,Lifestyle,Sunglasses,Astra,SP015,613.69,1057.26,20,Active
+PR0050,Astra USB Hub Model 050,Computing,USB Hub,Astra,SP003,3022.16,5118.93,16,Active
+PR0051,Vertex Smartphone Model 051,Electronics,Smartphone,Vertex,SP017,5354.79,7901.71,9,Active
+PR0052,Vertex Mixer Grinder Model 052,Home Appliances,Mixer Grinder,Vertex,SP014,2527.51,3604.03,29,Active
+PR0053,Vertex T-Shirt Model 053,Fashion,T-Shirt,Vertex,SP026,1337.66,1963.76,9,Active
+PR0054,Vertex Water Bottle Model 054,Lifestyle,Water Bottle,Vertex,SP017,927.49,1217.18,22,Active
+PR0055,Vertex Keyboard Model 055,Computing,Keyboard,Vertex,SP014,3122.34,5433.64,20,Active
+PR0056,Vertex Earbuds Model 056,Electronics,Earbuds,Vertex,SP024,6772.29,8497.63,9,Active
+PR0057,Vertex Air Fryer Model 057,Home Appliances,Air Fryer,Vertex,SP010,3369.8,4432.01,14,Active
+PR0058,Vertex Jeans Model 058,Fashion,Jeans,Vertex,SP004,1003.22,1727.5,12,Active
+PR0059,Vertex Travel Bag Model 059,Lifestyle,Travel Bag,Vertex,SP027,1276.01,1606.25,28,Active
+PR0060,Vertex Mouse Model 060,Computing,Mouse,Vertex,SP023,3617.34,4524.93,30,Discontinued
+PR0061,Vertex Bluetooth Speaker Model 061,Electronics,Bluetooth Speaker,Vertex,SP021,7796.22,12769.18,13,Active
+PR0062,Vertex Electric Kettle Model 062,Home Appliances,Electric Kettle,Vertex,SP009,3934.88,5092.3,30,Active
+PR0063,Vertex Jacket Model 063,Fashion,Jacket,Vertex,SP019,998.21,1557.21,10,Active
+PR0064,Vertex Desk Lamp Model 064,Lifestyle,Desk Lamp,Vertex,SP017,1020.99,1492.08,19,Active
+PR0065,Vertex Monitor Model 065,Computing,Monitor,Vertex,SP002,1020.98,1311.18,29,Active
+PR0066,Vertex Smartwatch Model 066,Electronics,Smartwatch,Vertex,SP009,7606.17,12089.15,10,Active
+PR0067,Vertex Vacuum Cleaner Model 067,Home Appliances,Vacuum Cleaner,Vertex,SP029,4707.92,6415.83,25,Active
+PR0068,Vertex Sneakers Model 068,Fashion,Sneakers,Vertex,SP029,1947.66,2892.57,8,Active
+PR0069,Vertex Fitness Mat Model 069,Lifestyle,Fitness Mat,Vertex,SP002,1404.85,1729.73,23,Discontinued
+PR0070,Vertex Webcam Model 070,Computing,Webcam,Vertex,SP004,2082.29,2692.29,28,Active
+PR0071,Vertex Power Bank Model 071,Electronics,Power Bank,Vertex,SP014,6701.77,11725.39,10,Active
+PR0072,Vertex Induction Cooktop Model 072,Home Appliances,Induction Cooktop,Vertex,SP025,6109.77,8467.58,25,Active
+PR0073,Vertex Backpack Model 073,Fashion,Backpack,Vertex,SP022,2363.22,3472.59,17,Active
+PR0074,Vertex Sunglasses Model 074,Lifestyle,Sunglasses,Vertex,SP012,514.12,858.42,8,Active
+PR0075,Vertex USB Hub Model 075,Computing,USB Hub,Vertex,SP023,4214.94,5986.45,18,Active
+PR0076,Orbit Smartphone Model 076,Electronics,Smartphone,Orbit,SP030,2365.69,4050.06,21,Active
+PR0077,Orbit Mixer Grinder Model 077,Home Appliances,Mixer Grinder,Orbit,SP012,5767.88,9511.33,9,Discontinued
+PR0078,Orbit T-Shirt Model 078,Fashion,T-Shirt,Orbit,SP002,2100.72,3026.7,14,Active
+PR0079,Orbit Water Bottle Model 079,Lifestyle,Water Bottle,Orbit,SP017,818.93,1134.93,30,Active
+PR0080,Orbit Keyboard Model 080,Computing,Keyboard,Orbit,SP019,2759.89,4031.31,18,Active
+PR0081,Orbit Earbuds Model 081,Electronics,Earbuds,Orbit,SP030,4865.26,6574.46,17,Discontinued
+PR0082,Orbit Air Fryer Model 082,Home Appliances,Air Fryer,Orbit,SP018,1574.02,2395.05,22,Active
+PR0083,Orbit Jeans Model 083,Fashion,Jeans,Orbit,SP020,1358.39,1926.58,26,Active
+PR0084,Orbit Travel Bag Model 084,Lifestyle,Travel Bag,Orbit,SP013,934.78,1413.82,12,Active
+PR0085,Orbit Mouse Model 085,Computing,Mouse,Orbit,SP001,1638.3,2865.61,15,Active
+PR0086,Orbit Bluetooth Speaker Model 086,Electronics,Bluetooth Speaker,Orbit,SP002,2020.62,3154.35,14,Discontinued
+PR0087,Orbit Electric Kettle Model 087,Home Appliances,Electric Kettle,Orbit,SP030,5409.42,7128.43,16,Active
+PR0088,Orbit Jacket Model 088,Fashion,Jacket,Orbit,SP028,1783.34,2496.86,26,Active
+PR0089,Orbit Desk Lamp Model 089,Lifestyle,Desk Lamp,Orbit,SP009,1140.86,1585.47,25,Active
+PR0090,Orbit Monitor Model 090,Computing,Monitor,Orbit,SP019,3997.3,5408.38,12,Active
+PR0091,Orbit Smartwatch Model 091,Electronics,Smartwatch,Orbit,SP010,6056.74,7800.56,29,Active
+PR0092,Orbit Vacuum Cleaner Model 092,Home Appliances,Vacuum Cleaner,Orbit,SP024,4273.51,7139.97,10,Active
+PR0093,Orbit Sneakers Model 093,Fashion,Sneakers,Orbit,SP006,1230.68,1677.44,15,Active
+PR0094,Orbit Fitness Mat Model 094,Lifestyle,Fitness Mat,Orbit,SP023,396.82,637.4,18,Active
+PR0095,Orbit Webcam Model 095,Computing,Webcam,Orbit,SP025,3692.72,5728.44,21,Active
+PR0096,Orbit Power Bank Model 096,Electronics,Power Bank,Orbit,SP027,8011.05,9947.54,8,Active
+PR0097,Orbit Induction Cooktop Model 097,Home Appliances,Induction Cooktop,Orbit,SP005,3695.13,5346.79,19,Active
+PR0098,Orbit Backpack Model 098,Fashion,Backpack,Orbit,SP002,1990.77,2970.15,17,Active
+PR0099,Orbit Sunglasses Model 099,Lifestyle,Sunglasses,Orbit,SP002,965.8,1227.26,15,Active
+PR0100,Orbit USB Hub Model 100,Computing,USB Hub,Orbit,SP023,2234.38,2811.76,30,Active
+PR0101,Prime Smartphone Model 101,Electronics,Smartphone,Prime,SP030,7724.84,9966.71,25,Active
+PR0102,Prime Mixer Grinder Model 102,Home Appliances,Mixer Grinder,Prime,SP021,5085.42,7656.19,14,Active
+PR0103,Prime T-Shirt Model 103,Fashion,T-Shirt,Prime,SP021,975.68,1462.45,22,Active
+PR0104,Prime Water Bottle Model 104,Lifestyle,Water Bottle,Prime,SP012,423.66,576.62,11,Active
+PR0105,Prime Keyboard Model 105,Computing,Keyboard,Prime,SP020,3385.22,4507.71,17,Active
+PR0106,Prime Earbuds Model 106,Electronics,Earbuds,Prime,SP030,8345.69,13175.05,10,Active
+PR0107,Prime Air Fryer Model 107,Home Appliances,Air Fryer,Prime,SP013,6649.85,11361.98,29,Active
+PR0108,Prime Jeans Model 108,Fashion,Jeans,Prime,SP021,540.9,770.14,11,Discontinued
+PR0109,Prime Travel Bag Model 109,Lifestyle,Travel Bag,Prime,SP027,603.37,752.82,24,Active
+PR0110,Prime Mouse Model 110,Computing,Mouse,Prime,SP007,3595.07,5589.7,10,Active
+PR0111,Prime Bluetooth Speaker Model 111,Electronics,Bluetooth Speaker,Prime,SP021,8778.47,11415.18,18,Active
+PR0112,Prime Electric Kettle Model 112,Home Appliances,Electric Kettle,Prime,SP017,1661.22,2267.09,20,Active
+PR0113,Prime Jacket Model 113,Fashion,Jacket,Prime,SP029,1405.22,1912.86,16,Active
+PR0114,Prime Desk Lamp Model 114,Lifestyle,Desk Lamp,Prime,SP017,1402.47,2225.75,15,Active
+PR0115,Prime Monitor Model 115,Computing,Monitor,Prime,SP005,3358.86,4793.86,26,Active
+PR0116,Prime Smartwatch Model 116,Electronics,Smartwatch,Prime,SP010,4264.17,6217.14,25,Active
+PR0117,Prime Vacuum Cleaner Model 117,Home Appliances,Vacuum Cleaner,Prime,SP011,2324.0,2851.64,16,Active
+PR0118,Prime Sneakers Model 118,Fashion,Sneakers,Prime,SP025,1712.0,2640.44,17,Active
+PR0119,Prime Fitness Mat Model 119,Lifestyle,Fitness Mat,Prime,SP029,573.71,886.99,21,Active
+PR0120,Prime Webcam Model 120,Computing,Webcam,Prime,SP025,4154.87,5180.05,9,Active
+PR0121,Prime Power Bank Model 121,Electronics,Power Bank,Prime,SP021,8287.03,11306.82,30,Active
+PR0122,Prime Induction Cooktop Model 122,Home Appliances,Induction Cooktop,Prime,SP014,3154.33,4814.62,9,Active
+PR0123,Prime Backpack Model 123,Fashion,Backpack,Prime,SP005,1725.33,2417.82,14,Active
+PR0124,Prime Sunglasses Model 124,Lifestyle,Sunglasses,Prime,SP003,812.77,1036.44,11,Active
+PR0125,Prime USB Hub Model 125,Computing,USB Hub,Prime,SP022,1119.52,1651.73,30,Active
+PR0126,Nova Smartphone Model 126,Electronics,Smartphone,Nova,SP028,2511.28,3314.53,9,Active
+PR0127,Nova Mixer Grinder Model 127,Home Appliances,Mixer Grinder,Nova,SP001,2843.99,4948.65,10,Active
+PR0128,Nova T-Shirt Model 128,Fashion,T-Shirt,Nova,SP023,2256.43,3486.7,11,Active
+PR0129,Nova Water Bottle Model 129,Lifestyle,Water Bottle,Nova,SP021,1162.77,1610.21,21,Active
+PR0130,Nova Keyboard Model 130,Computing,Keyboard,Nova,SP010,4165.28,6310.43,14,Active
+PR0131,Nova Earbuds Model 131,Electronics,Earbuds,Nova,SP019,5150.98,6976.19,12,Active
+PR0132,Nova Air Fryer Model 132,Home Appliances,Air Fryer,Nova,SP019,3096.13,5178.63,23,Active
+PR0133,Nova Jeans Model 133,Fashion,Jeans,Nova,SP012,1589.23,2737.05,26,Active
+PR0134,Nova Travel Bag Model 134,Lifestyle,Travel Bag,Nova,SP009,1160.36,1834.61,23,Active
+PR0135,Nova Mouse Model 135,Computing,Mouse,Nova,SP018,3461.57,4529.33,15,Active
+PR0136,Nova Bluetooth Speaker Model 136,Electronics,Bluetooth Speaker,Nova,SP018,8009.77,10590.93,9,Active
+PR0137,Nova Electric Kettle Model 137,Home Appliances,Electric Kettle,Nova,SP029,1532.87,2196.66,12,Active
+PR0138,Nova Jacket Model 138,Fashion,Jacket,Nova,SP004,1057.22,1374.72,24,Active
+PR0139,Nova Desk Lamp Model 139,Lifestyle,Desk Lamp,Nova,SP024,747.05,1176.36,17,Active
+PR0140,Nova Monitor Model 140,Computing,Monitor,Nova,SP005,1277.08,1832.98,12,Active
+PR0141,Nova Smartwatch Model 141,Electronics,Smartwatch,Nova,SP002,6061.13,7642.96,15,Active
+PR0142,Nova Vacuum Cleaner Model 142,Home Appliances,Vacuum Cleaner,Nova,SP003,5673.42,7921.2,12,Active
+PR0143,Nova Sneakers Model 143,Fashion,Sneakers,Nova,SP009,1306.17,1961.63,19,Active
+PR0144,Nova Fitness Mat Model 144,Lifestyle,Fitness Mat,Nova,SP019,388.42,661.73,12,Active
+PR0145,Nova Webcam Model 145,Computing,Webcam,Nova,SP013,3476.16,6081.43,26,Active
+PR0146,Nova Power Bank Model 146,Electronics,Power Bank,Nova,SP030,2107.48,2800.29,21,Active
+PR0147,Nova Induction Cooktop Model 147,Home Appliances,Induction Cooktop,Nova,SP030,1934.66,2805.38,14,Active
+PR0148,Nova Backpack Model 148,Fashion,Backpack,Nova,SP004,1709.58,2282.02,13,Active
+PR0149,Nova Sunglasses Model 149,Lifestyle,Sunglasses,Nova,SP011,673.78,909.21,16,Active
+PR0150,Nova USB Hub Model 150,Computing,USB Hub,Nova,SP027,2766.65,3854.98,16,Active
+PR0151,Astra Smartphone Model 151,Electronics,Smartphone,Astra,SP026,8526.97,11220.8,29,Active
+PR0152,Astra Mixer Grinder Model 152,Home Appliances,Mixer Grinder,Astra,SP016,5588.64,8026.06,14,Active
+PR0153,Astra T-Shirt Model 153,Fashion,T-Shirt,Astra,SP011,1422.5,1759.97,28,Active
+PR0154,Astra Water Bottle Model 154,Lifestyle,Water Bottle,Astra,SP002,1362.99,2113.4,23,Active
+PR0155,Astra Keyboard Model 155,Computing,Keyboard,Astra,SP001,1626.9,2539.27,10,Active
+PR0156,Astra Earbuds Model 156,Electronics,Earbuds,Astra,SP012,6896.75,11603.42,17,Active
+PR0157,Astra Air Fryer Model 157,Home Appliances,Air Fryer,Astra,SP002,3181.08,4824.9,24,Active
+PR0158,Astra Jeans Model 158,Fashion,Jeans,Astra,SP005,537.26,767.57,26,Active
+PR0159,Astra Travel Bag Model 159,Lifestyle,Travel Bag,Astra,SP022,1190.46,1497.77,26,Active
+PR0160,Astra Mouse Model 160,Computing,Mouse,Astra,SP017,3650.95,5096.13,16,Active
+PR0161,Astra Bluetooth Speaker Model 161,Electronics,Bluetooth Speaker,Astra,SP004,4654.81,7489.8,8,Active
+PR0162,Astra Electric Kettle Model 162,Home Appliances,Electric Kettle,Astra,SP012,4992.59,7615.64,19,Active
+PR0163,Astra Jacket Model 163,Fashion,Jacket,Astra,SP009,1872.3,2329.08,16,Active
+PR0164,Astra Desk Lamp Model 164,Lifestyle,Desk Lamp,Astra,SP030,801.73,1226.28,14,Active
+PR0165,Astra Monitor Model 165,Computing,Monitor,Astra,SP016,2183.29,3038.51,19,Active
+PR0166,Astra Smartwatch Model 166,Electronics,Smartwatch,Astra,SP007,3811.68,5970.48,16,Active
+PR0167,Astra Vacuum Cleaner Model 167,Home Appliances,Vacuum Cleaner,Astra,SP001,4606.69,5950.69,10,Active
+PR0168,Astra Sneakers Model 168,Fashion,Sneakers,Astra,SP013,1136.92,1540.81,8,Active
+PR0169,Astra Fitness Mat Model 169,Lifestyle,Fitness Mat,Astra,SP027,1202.01,2079.62,11,Active
+PR0170,Astra Webcam Model 170,Computing,Webcam,Astra,SP002,2389.09,3528.22,14,Discontinued
+PR0171,Astra Power Bank Model 171,Electronics,Power Bank,Astra,SP023,6152.94,8847.27,8,Active
+PR0172,Astra Induction Cooktop Model 172,Home Appliances,Induction Cooktop,Astra,SP017,5642.61,7209.79,18,Active
+PR0173,Astra Backpack Model 173,Fashion,Backpack,Astra,SP030,999.89,1246.08,24,Active
+PR0174,Astra Sunglasses Model 174,Lifestyle,Sunglasses,Astra,SP016,733.82,1051.83,10,Active
+PR0175,Astra USB Hub Model 175,Computing,USB Hub,Astra,SP026,1280.31,1923.45,16,Active
+PR0176,Vertex Smartphone Model 176,Electronics,Smartphone,Vertex,SP013,2570.72,3668.35,10,Discontinued
+PR0177,Vertex Mixer Grinder Model 177,Home Appliances,Mixer Grinder,Vertex,SP029,5586.56,7574.32,22,Active
+PR0178,Vertex T-Shirt Model 178,Fashion,T-Shirt,Vertex,SP005,2158.24,3644.7,10,Active
+PR0179,Vertex Water Bottle Model 179,Lifestyle,Water Bottle,Vertex,SP022,1324.98,2229.37,23,Active
+PR0180,Vertex Keyboard Model 180,Computing,Keyboard,Vertex,SP020,2937.39,3727.12,14,Active
+PR0181,Vertex Earbuds Model 181,Electronics,Earbuds,Vertex,SP012,5333.78,8433.76,28,Active
+PR0182,Vertex Air Fryer Model 182,Home Appliances,Air Fryer,Vertex,SP009,5909.94,9427.19,11,Active
+PR0183,Vertex Jeans Model 183,Fashion,Jeans,Vertex,SP025,1125.56,1557.51,8,Active
+PR0184,Vertex Travel Bag Model 184,Lifestyle,Travel Bag,Vertex,SP022,895.19,1499.82,28,Active
+PR0185,Vertex Mouse Model 185,Computing,Mouse,Vertex,SP008,4044.25,6492.31,27,Active
+PR0186,Vertex Bluetooth Speaker Model 186,Electronics,Bluetooth Speaker,Vertex,SP005,4976.44,6426.84,15,Active
+PR0187,Vertex Electric Kettle Model 187,Home Appliances,Electric Kettle,Vertex,SP021,3495.61,4762.74,8,Active
+PR0188,Vertex Jacket Model 188,Fashion,Jacket,Vertex,SP007,1769.72,3090.31,9,Active
+PR0189,Vertex Desk Lamp Model 189,Lifestyle,Desk Lamp,Vertex,SP004,577.62,963.55,25,Active
+PR0190,Vertex Monitor Model 190,Computing,Monitor,Vertex,SP020,3490.45,4776.27,15,Active
+PR0191,Vertex Smartwatch Model 191,Electronics,Smartwatch,Vertex,SP030,6032.92,8848.31,25,Active
+PR0192,Vertex Vacuum Cleaner Model 192,Home Appliances,Vacuum Cleaner,Vertex,SP021,5088.41,8181.79,14,Active
+PR0193,Vertex Sneakers Model 193,Fashion,Sneakers,Vertex,SP003,1126.25,1640.61,25,Active
+PR0194,Vertex Fitness Mat Model 194,Lifestyle,Fitness Mat,Vertex,SP025,577.52,981.1,21,Active
+PR0195,Vertex Webcam Model 195,Computing,Webcam,Vertex,SP019,2502.73,4031.94,19,Active
+PR0196,Vertex Power Bank Model 196,Electronics,Power Bank,Vertex,SP008,3650.34,5884.79,28,Active
+PR0197,Vertex Induction Cooktop Model 197,Home Appliances,Induction Cooktop,Vertex,SP004,6128.69,9435.64,26,Active
+PR0198,Vertex Backpack Model 198,Fashion,Backpack,Vertex,SP029,1892.06,2749.44,11,Active
+PR0199,Vertex Sunglasses Model 199,Lifestyle,Sunglasses,Vertex,SP023,1299.82,2027.57,13,Discontinued
+PR0200,Vertex USB Hub Model 200,Computing,USB Hub,Vertex,SP025,2177.76,3721.01,25,Active
+PR0201,Orbit Smartphone Model 201,Electronics,Smartphone,Orbit,SP027,7533.82,10346.54,17,Active
+PR0202,Orbit Mixer Grinder Model 202,Home Appliances,Mixer Grinder,Orbit,SP006,6693.81,11407.25,15,Active
+PR0203,Orbit T-Shirt Model 203,Fashion,T-Shirt,Orbit,SP014,1306.87,1784.63,10,Active
+PR0204,Orbit Water Bottle Model 204,Lifestyle,Water Bottle,Orbit,SP003,1400.41,2304.23,13,Active
+PR0205,Orbit Keyboard Model 205,Computing,Keyboard,Orbit,SP020,3582.83,5514.53,28,Active
+PR0206,Orbit Earbuds Model 206,Electronics,Earbuds,Orbit,SP030,6154.91,10079.08,13,Active
+PR0207,Orbit Air Fryer Model 207,Home Appliances,Air Fryer,Orbit,SP022,5896.89,8343.67,25,Active
+PR0208,Orbit Jeans Model 208,Fashion,Jeans,Orbit,SP028,1231.16,1624.97,13,Active
+PR0209,Orbit Travel Bag Model 209,Lifestyle,Travel Bag,Orbit,SP028,1259.18,1961.49,24,Active
+PR0210,Orbit Mouse Model 210,Computing,Mouse,Orbit,SP007,2509.6,3378.59,20,Active
+PR0211,Orbit Bluetooth Speaker Model 211,Electronics,Bluetooth Speaker,Orbit,SP018,3812.86,6442.68,29,Active
+PR0212,Orbit Electric Kettle Model 212,Home Appliances,Electric Kettle,Orbit,SP022,4048.99,5008.52,11,Active
+PR0213,Orbit Jacket Model 213,Fashion,Jacket,Orbit,SP005,1570.32,2511.63,12,Active
+PR0214,Orbit Desk Lamp Model 214,Lifestyle,Desk Lamp,Orbit,SP001,1487.51,2399.57,26,Active
+PR0215,Orbit Monitor Model 215,Computing,Monitor,Orbit,SP006,1850.91,2557.21,22,Active
+PR0216,Orbit Smartwatch Model 216,Electronics,Smartwatch,Orbit,SP011,3923.11,5554.69,25,Active
+PR0217,Orbit Vacuum Cleaner Model 217,Home Appliances,Vacuum Cleaner,Orbit,SP026,2180.44,2751.33,18,Active
+PR0218,Orbit Sneakers Model 218,Fashion,Sneakers,Orbit,SP017,952.12,1290.07,21,Discontinued
+PR0219,Orbit Fitness Mat Model 219,Lifestyle,Fitness Mat,Orbit,SP004,613.96,807.0,21,Active
+PR0220,Orbit Webcam Model 220,Computing,Webcam,Orbit,SP005,1983.83,2494.1,11,Active
+PR0221,Orbit Power Bank Model 221,Electronics,Power Bank,Orbit,SP021,2721.37,3470.18,8,Active
+PR0222,Orbit Induction Cooktop Model 222,Home Appliances,Induction Cooktop,Orbit,SP030,1550.86,2250.75,29,Active
+PR0223,Orbit Backpack Model 223,Fashion,Backpack,Orbit,SP002,1038.57,1472.88,30,Discontinued
+PR0224,Orbit Sunglasses Model 224,Lifestyle,Sunglasses,Orbit,SP002,817.01,1303.6,26,Active
+PR0225,Orbit USB Hub Model 225,Computing,USB Hub,Orbit,SP015,2301.35,3151.64,24,Active
+PR0226,Prime Smartphone Model 226,Electronics,Smartphone,Prime,SP018,6815.83,11737.71,25,Active
+PR0227,Prime Mixer Grinder Model 227,Home Appliances,Mixer Grinder,Prime,SP030,6267.62,9610.91,26,Active
+PR0228,Prime T-Shirt Model 228,Fashion,T-Shirt,Prime,SP017,1998.34,2761.72,19,Active
+PR0229,Prime Water Bottle Model 229,Lifestyle,Water Bottle,Prime,SP017,1255.88,2095.06,26,Active
+PR0230,Prime Keyboard Model 230,Computing,Keyboard,Prime,SP028,1552.19,2304.1,23,Active
+PR0231,Prime Earbuds Model 231,Electronics,Earbuds,Prime,SP025,7878.08,10414.58,13,Active
+PR0232,Prime Air Fryer Model 232,Home Appliances,Air Fryer,Prime,SP003,2430.53,3441.65,14,Active
+PR0233,Prime Jeans Model 233,Fashion,Jeans,Prime,SP029,630.61,834.82,18,Active
+PR0234,Prime Travel Bag Model 234,Lifestyle,Travel Bag,Prime,SP011,335.77,544.23,12,Active
+PR0235,Prime Mouse Model 235,Computing,Mouse,Prime,SP015,1746.79,2249.8,30,Active
+PR0236,Prime Bluetooth Speaker Model 236,Electronics,Bluetooth Speaker,Prime,SP008,7113.76,8788.05,28,Active
+PR0237,Prime Electric Kettle Model 237,Home Appliances,Electric Kettle,Prime,SP023,1980.2,3313.66,30,Active
+PR0238,Prime Jacket Model 238,Fashion,Jacket,Prime,SP003,1681.28,2258.15,30,Active
+PR0239,Prime Desk Lamp Model 239,Lifestyle,Desk Lamp,Prime,SP006,1324.66,1797.66,29,Active
+PR0240,Prime Monitor Model 240,Computing,Monitor,Prime,SP026,4212.35,5638.14,27,Discontinued
+PR0241,Prime Smartwatch Model 241,Electronics,Smartwatch,Prime,SP027,8436.47,12869.12,27,Active
+PR0242,Prime Vacuum Cleaner Model 242,Home Appliances,Vacuum Cleaner,Prime,SP005,1905.36,3185.15,9,Active
+PR0243,Prime Sneakers Model 243,Fashion,Sneakers,Prime,SP028,719.3,1083.43,23,Active
+PR0244,Prime Fitness Mat Model 244,Lifestyle,Fitness Mat,Prime,SP015,1323.15,1777.68,24,Active
+PR0245,Prime Webcam Model 245,Computing,Webcam,Prime,SP025,2097.31,2664.51,22,Active
+PR0246,Prime Power Bank Model 246,Electronics,Power Bank,Prime,SP029,8146.04,13586.92,8,Active
+PR0247,Prime Induction Cooktop Model 247,Home Appliances,Induction Cooktop,Prime,SP006,3865.67,5661.95,24,Active
+PR0248,Prime Backpack Model 248,Fashion,Backpack,Prime,SP022,636.2,1055.44,15,Active
+PR0249,Prime Sunglasses Model 249,Lifestyle,Sunglasses,Prime,SP001,430.1,724.33,19,Active
+PR0250,Prime USB Hub Model 250,Computing,USB Hub,Prime,SP009,1269.44,1703.64,20,Active
+PR0251,Nova Smartphone Model 251,Electronics,Smartphone,Nova,SP024,6303.28,10094.97,29,Active
+PR0252,Nova Mixer Grinder Model 252,Home Appliances,Mixer Grinder,Nova,SP016,5541.69,9625.91,13,Active
+PR0253,Nova T-Shirt Model 253,Fashion,T-Shirt,Nova,SP030,583.93,890.53,20,Active
+PR0254,Nova Water Bottle Model 254,Lifestyle,Water Bottle,Nova,SP027,1217.08,1746.31,16,Active
+PR0255,Nova Keyboard Model 255,Computing,Keyboard,Nova,SP003,2183.69,3591.05,11,Active
+PR0256,Nova Earbuds Model 256,Electronics,Earbuds,Nova,SP010,7971.51,10727.03,13,Active
+PR0257,Nova Air Fryer Model 257,Home Appliances,Air Fryer,Nova,SP008,4939.65,6525.44,19,Active
+PR0258,Nova Jeans Model 258,Fashion,Jeans,Nova,SP007,913.49,1160.79,30,Active
+PR0259,Nova Travel Bag Model 259,Lifestyle,Travel Bag,Nova,SP022,1490.17,1879.02,14,Active
+PR0260,Nova Mouse Model 260,Computing,Mouse,Nova,SP002,2490.73,3791.13,11,Discontinued
+PR0261,Nova Bluetooth Speaker Model 261,Electronics,Bluetooth Speaker,Nova,SP004,6821.86,8621.19,27,Discontinued
+PR0262,Nova Electric Kettle Model 262,Home Appliances,Electric Kettle,Nova,SP009,2895.68,4004.83,30,Active
+PR0263,Nova Jacket Model 263,Fashion,Jacket,Nova,SP021,2335.57,3315.72,25,Active
+PR0264,Nova Desk Lamp Model 264,Lifestyle,Desk Lamp,Nova,SP002,370.95,644.32,25,Active
+PR0265,Nova Monitor Model 265,Computing,Monitor,Nova,SP003,3490.23,5138.48,29,Active
+PR0266,Nova Smartwatch Model 266,Electronics,Smartwatch,Nova,SP007,5843.01,9016.35,9,Active
+PR0267,Nova Vacuum Cleaner Model 267,Home Appliances,Vacuum Cleaner,Nova,SP026,4368.65,6444.96,25,Active
+PR0268,Nova Sneakers Model 268,Fashion,Sneakers,Nova,SP002,527.72,889.85,16,Active
+PR0269,Nova Fitness Mat Model 269,Lifestyle,Fitness Mat,Nova,SP029,496.19,682.79,29,Active
+PR0270,Nova Webcam Model 270,Computing,Webcam,Nova,SP025,4430.5,6473.85,30,Active
+PR0271,Nova Power Bank Model 271,Electronics,Power Bank,Nova,SP030,8479.36,13021.28,24,Active
+PR0272,Nova Induction Cooktop Model 272,Home Appliances,Induction Cooktop,Nova,SP028,1589.74,2153.14,24,Active
+PR0273,Nova Backpack Model 273,Fashion,Backpack,Nova,SP020,729.82,1212.48,11,Active
+PR0274,Nova Sunglasses Model 274,Lifestyle,Sunglasses,Nova,SP021,1049.8,1525.61,17,Active
+PR0275,Nova USB Hub Model 275,Computing,USB Hub,Nova,SP028,3166.31,5285.07,21,Active
+PR0276,Astra Smartphone Model 276,Electronics,Smartphone,Astra,SP026,5733.09,7317.87,27,Discontinued
+PR0277,Astra Mixer Grinder Model 277,Home Appliances,Mixer Grinder,Astra,SP009,3710.09,6056.87,24,Active
+PR0278,Astra T-Shirt Model 278,Fashion,T-Shirt,Astra,SP014,695.28,1068.99,13,Active
+PR0279,Astra Water Bottle Model 279,Lifestyle,Water Bottle,Astra,SP003,443.21,604.81,27,Discontinued
+PR0280,Astra Keyboard Model 280,Computing,Keyboard,Astra,SP011,4098.22,5515.34,24,Active
+PR0281,Astra Earbuds Model 281,Electronics,Earbuds,Astra,SP007,5054.91,7943.75,15,Active
+PR0282,Astra Air Fryer Model 282,Home Appliances,Air Fryer,Astra,SP016,4776.9,6067.43,16,Active
+PR0283,Astra Jeans Model 283,Fashion,Jeans,Astra,SP020,1721.78,2144.56,14,Active
+PR0284,Astra Travel Bag Model 284,Lifestyle,Travel Bag,Astra,SP019,1295.13,2128.82,8,Active
+PR0285,Astra Mouse Model 285,Computing,Mouse,Astra,SP025,2850.79,4567.4,13,Active
+PR0286,Astra Bluetooth Speaker Model 286,Electronics,Bluetooth Speaker,Astra,SP006,4637.36,6079.29,28,Active
+PR0287,Astra Electric Kettle Model 287,Home Appliances,Electric Kettle,Astra,SP020,4156.65,6763.26,9,Active
+PR0288,Astra Jacket Model 288,Fashion,Jacket,Astra,SP029,1000.05,1741.74,23,Active
+PR0289,Astra Desk Lamp Model 289,Lifestyle,Desk Lamp,Astra,SP028,1494.69,2509.3,22,Active
+PR0290,Astra Monitor Model 290,Computing,Monitor,Astra,SP016,2376.0,3057.91,29,Active
+PR0291,Astra Smartwatch Model 291,Electronics,Smartwatch,Astra,SP013,5411.13,7693.87,13,Active
+PR0292,Astra Vacuum Cleaner Model 292,Home Appliances,Vacuum Cleaner,Astra,SP021,1884.82,2480.51,23,Active
+PR0293,Astra Sneakers Model 293,Fashion,Sneakers,Astra,SP007,1006.97,1705.77,23,Active
+PR0294,Astra Fitness Mat Model 294,Lifestyle,Fitness Mat,Astra,SP012,466.79,677.89,22,Active
+PR0295,Astra Webcam Model 295,Computing,Webcam,Astra,SP021,3497.58,4276.28,30,Active
+PR0296,Astra Power Bank Model 296,Electronics,Power Bank,Astra,SP028,8067.12,11369.41,24,Active
+PR0297,Astra Induction Cooktop Model 297,Home Appliances,Induction Cooktop,Astra,SP026,4638.54,7191.33,14,Active
+PR0298,Astra Backpack Model 298,Fashion,Backpack,Astra,SP002,983.86,1575.93,9,Active
+PR0299,Astra Sunglasses Model 299,Lifestyle,Sunglasses,Astra,SP030,635.8,1075.09,30,Active
+PR0300,Astra USB Hub Model 300,Computing,USB Hub,Astra,SP025,4222.43,6131.39,14,Active
+PR0301,Vertex Smartphone Model 301,Electronics,Smartphone,Vertex,SP012,7752.2,10718.03,26,Active
+PR0302,Vertex Mixer Grinder Model 302,Home Appliances,Mixer Grinder,Vertex,SP028,6390.32,9212.36,22,Active
+PR0303,Vertex T-Shirt Model 303,Fashion,T-Shirt,Vertex,SP015,1481.74,2580.89,26,Active
+PR0304,Vertex Water Bottle Model 304,Lifestyle,Water Bottle,Vertex,SP030,1433.9,1886.41,10,Active
+PR0305,Vertex Keyboard Model 305,Computing,Keyboard,Vertex,SP009,1306.28,1715.28,22,Active
+PR0306,Vertex Earbuds Model 306,Electronics,Earbuds,Vertex,SP020,3809.44,5147.21,12,Discontinued
+PR0307,Vertex Air Fryer Model 307,Home Appliances,Air Fryer,Vertex,SP028,3043.9,4254.32,8,Active
+PR0308,Vertex Jeans Model 308,Fashion,Jeans,Vertex,SP021,2318.64,3910.37,26,Active
+PR0309,Vertex Travel Bag Model 309,Lifestyle,Travel Bag,Vertex,SP025,1406.09,1854.46,9,Active
+PR0310,Vertex Mouse Model 310,Computing,Mouse,Vertex,SP016,4441.06,6342.01,11,Active
+PR0311,Vertex Bluetooth Speaker Model 311,Electronics,Bluetooth Speaker,Vertex,SP001,8451.21,12026.14,17,Active
+PR0312,Vertex Electric Kettle Model 312,Home Appliances,Electric Kettle,Vertex,SP003,5933.84,7450.57,19,Active
+PR0313,Vertex Jacket Model 313,Fashion,Jacket,Vertex,SP023,1843.39,2903.92,27,Active
+PR0314,Vertex Desk Lamp Model 314,Lifestyle,Desk Lamp,Vertex,SP030,1351.9,1963.1,11,Active
+PR0315,Vertex Monitor Model 315,Computing,Monitor,Vertex,SP024,2428.19,3727.13,9,Active
+PR0316,Vertex Smartwatch Model 316,Electronics,Smartwatch,Vertex,SP005,6711.85,10173.54,14,Active
+PR0317,Vertex Vacuum Cleaner Model 317,Home Appliances,Vacuum Cleaner,Vertex,SP012,3511.42,5994.14,12,Active
+PR0318,Vertex Sneakers Model 318,Fashion,Sneakers,Vertex,SP022,1654.86,2218.99,16,Active
+PR0319,Vertex Fitness Mat Model 319,Lifestyle,Fitness Mat,Vertex,SP021,1348.88,2192.42,30,Active
+PR0320,Vertex Webcam Model 320,Computing,Webcam,Vertex,SP028,3419.73,4948.24,18,Active
+PR0321,Vertex Power Bank Model 321,Electronics,Power Bank,Vertex,SP022,4660.51,7842.73,25,Active
+PR0322,Vertex Induction Cooktop Model 322,Home Appliances,Induction Cooktop,Vertex,SP001,3350.89,5610.63,30,Active
+PR0323,Vertex Backpack Model 323,Fashion,Backpack,Vertex,SP015,2016.47,3481.07,17,Active
+PR0324,Vertex Sunglasses Model 324,Lifestyle,Sunglasses,Vertex,SP030,801.27,1085.06,17,Active
+PR0325,Vertex USB Hub Model 325,Computing,USB Hub,Vertex,SP020,4111.67,6590.61,18,Active
+PR0326,Orbit Smartphone Model 326,Electronics,Smartphone,Orbit,SP006,7934.58,13142.64,23,Active
+PR0327,Orbit Mixer Grinder Model 327,Home Appliances,Mixer Grinder,Orbit,SP030,4794.29,7800.01,12,Active
+PR0328,Orbit T-Shirt Model 328,Fashion,T-Shirt,Orbit,SP020,878.67,1378.67,18,Active
+PR0329,Orbit Water Bottle Model 329,Lifestyle,Water Bottle,Orbit,SP010,400.99,556.58,18,Active
+PR0330,Orbit Keyboard Model 330,Computing,Keyboard,Orbit,SP001,4285.35,6397.15,21,Active
+PR0331,Orbit Earbuds Model 331,Electronics,Earbuds,Orbit,SP014,2041.13,3372.62,14,Active
+PR0332,Orbit Air Fryer Model 332,Home Appliances,Air Fryer,Orbit,SP004,4540.51,5586.31,8,Active
+PR0333,Orbit Jeans Model 333,Fashion,Jeans,Orbit,SP010,2045.88,2845.04,19,Active
+PR0334,Orbit Travel Bag Model 334,Lifestyle,Travel Bag,Orbit,SP003,1127.36,1381.71,11,Active
+PR0335,Orbit Mouse Model 335,Computing,Mouse,Orbit,SP011,3821.41,6460.52,19,Active
+PR0336,Orbit Bluetooth Speaker Model 336,Electronics,Bluetooth Speaker,Orbit,SP006,6256.99,8111.61,21,Active
+PR0337,Orbit Electric Kettle Model 337,Home Appliances,Electric Kettle,Orbit,SP010,6689.94,8909.82,25,Active
+PR0338,Orbit Jacket Model 338,Fashion,Jacket,Orbit,SP012,532.71,851.87,25,Active
+PR0339,Orbit Desk Lamp Model 339,Lifestyle,Desk Lamp,Orbit,SP023,1362.28,2196.5,11,Active
+PR0340,Orbit Monitor Model 340,Computing,Monitor,Orbit,SP006,3400.16,4548.44,28,Discontinued
+PR0341,Orbit Smartwatch Model 341,Electronics,Smartwatch,Orbit,SP014,3584.64,5734.35,18,Active
+PR0342,Orbit Vacuum Cleaner Model 342,Home Appliances,Vacuum Cleaner,Orbit,SP005,6325.55,8124.3,8,Active
+PR0343,Orbit Sneakers Model 343,Fashion,Sneakers,Orbit,SP001,1886.2,3203.37,19,Active
+PR0344,Orbit Fitness Mat Model 344,Lifestyle,Fitness Mat,Orbit,SP017,637.61,903.09,23,Discontinued
+PR0345,Orbit Webcam Model 345,Computing,Webcam,Orbit,SP020,3848.82,5483.77,21,Active
+PR0346,Orbit Power Bank Model 346,Electronics,Power Bank,Orbit,SP007,5169.95,7770.57,29,Active
+PR0347,Orbit Induction Cooktop Model 347,Home Appliances,Induction Cooktop,Orbit,SP024,2655.08,3866.53,22,Active
+PR0348,Orbit Backpack Model 348,Fashion,Backpack,Orbit,SP022,2033.95,2714.92,20,Active
+PR0349,Orbit Sunglasses Model 349,Lifestyle,Sunglasses,Orbit,SP025,1429.76,2175.13,17,Active
+PR0350,Orbit USB Hub Model 350,Computing,USB Hub,Orbit,SP016,2642.27,4195.27,25,Active
+PR0351,Prime Smartphone Model 351,Electronics,Smartphone,Prime,SP003,4936.04,7754.96,13,Discontinued
+PR0352,Prime Mixer Grinder Model 352,Home Appliances,Mixer Grinder,Prime,SP008,4217.39,6358.95,27,Active
+PR0353,Prime T-Shirt Model 353,Fashion,T-Shirt,Prime,SP030,523.49,643.08,21,Active
+PR0354,Prime Water Bottle Model 354,Lifestyle,Water Bottle,Prime,SP017,951.4,1349.45,11,Active
+PR0355,Prime Keyboard Model 355,Computing,Keyboard,Prime,SP019,4325.39,7225.41,22,Active
+PR0356,Prime Earbuds Model 356,Electronics,Earbuds,Prime,SP028,3152.64,4344.1,11,Active
+PR0357,Prime Air Fryer Model 357,Home Appliances,Air Fryer,Prime,SP010,5945.73,9482.17,14,Active
+PR0358,Prime Jeans Model 358,Fashion,Jeans,Prime,SP017,2288.77,3091.32,26,Active
+PR0359,Prime Travel Bag Model 359,Lifestyle,Travel Bag,Prime,SP009,405.22,526.03,17,Active
+PR0360,Prime Mouse Model 360,Computing,Mouse,Prime,SP008,1472.1,2050.49,21,Active
+PR0361,Prime Bluetooth Speaker Model 361,Electronics,Bluetooth Speaker,Prime,SP006,3795.83,6324.22,12,Active
+PR0362,Prime Electric Kettle Model 362,Home Appliances,Electric Kettle,Prime,SP008,5847.36,8534.86,13,Active
+PR0363,Prime Jacket Model 363,Fashion,Jacket,Prime,SP011,1971.43,2561.73,12,Discontinued
+PR0364,Prime Desk Lamp Model 364,Lifestyle,Desk Lamp,Prime,SP027,599.54,924.58,9,Active
+PR0365,Prime Monitor Model 365,Computing,Monitor,Prime,SP007,3476.7,5309.08,28,Active
+PR0366,Prime Smartwatch Model 366,Electronics,Smartwatch,Prime,SP006,3394.9,5914.13,8,Active
+PR0367,Prime Vacuum Cleaner Model 367,Home Appliances,Vacuum Cleaner,Prime,SP023,3210.6,4667.76,16,Active
+PR0368,Prime Sneakers Model 368,Fashion,Sneakers,Prime,SP012,2257.09,3797.25,30,Active
+PR0369,Prime Fitness Mat Model 369,Lifestyle,Fitness Mat,Prime,SP009,1172.09,1724.03,30,Active
+PR0370,Prime Webcam Model 370,Computing,Webcam,Prime,SP008,1177.25,1818.97,14,Active
+PR0371,Prime Power Bank Model 371,Electronics,Power Bank,Prime,SP015,5264.24,6540.11,29,Active
+PR0372,Prime Induction Cooktop Model 372,Home Appliances,Induction Cooktop,Prime,SP007,6679.46,9271.75,27,Active
+PR0373,Prime Backpack Model 373,Fashion,Backpack,Prime,SP021,1475.74,1858.25,26,Active
+PR0374,Prime Sunglasses Model 374,Lifestyle,Sunglasses,Prime,SP017,938.41,1426.02,29,Active
+PR0375,Prime USB Hub Model 375,Computing,USB Hub,Prime,SP028,3931.78,6007.92,15,Active
+PR0376,Nova Smartphone Model 376,Electronics,Smartphone,Nova,SP023,3024.8,3718.49,21,Active
+PR0377,Nova Mixer Grinder Model 377,Home Appliances,Mixer Grinder,Nova,SP019,3814.07,6386.21,24,Active
+PR0378,Nova T-Shirt Model 378,Fashion,T-Shirt,Nova,SP001,1023.68,1276.55,30,Active
+PR0379,Nova Water Bottle Model 379,Lifestyle,Water Bottle,Nova,SP018,710.15,928.72,20,Active
+PR0380,Nova Keyboard Model 380,Computing,Keyboard,Nova,SP006,2026.82,3321.48,23,Active
+PR0381,Nova Earbuds Model 381,Electronics,Earbuds,Nova,SP028,5352.32,7923.29,23,Active
+PR0382,Nova Air Fryer Model 382,Home Appliances,Air Fryer,Nova,SP021,5912.58,8691.73,15,Active
+PR0383,Nova Jeans Model 383,Fashion,Jeans,Nova,SP017,1337.77,1971.72,17,Active
+PR0384,Nova Travel Bag Model 384,Lifestyle,Travel Bag,Nova,SP017,944.38,1163.31,12,Active
+PR0385,Nova Mouse Model 385,Computing,Mouse,Nova,SP018,3101.97,4051.67,27,Active
+PR0386,Nova Bluetooth Speaker Model 386,Electronics,Bluetooth Speaker,Nova,SP016,2970.84,4034.13,21,Active
+PR0387,Nova Electric Kettle Model 387,Home Appliances,Electric Kettle,Nova,SP011,4537.05,6974.83,21,Active
+PR0388,Nova Jacket Model 388,Fashion,Jacket,Nova,SP024,946.01,1342.58,20,Active
+PR0389,Nova Desk Lamp Model 389,Lifestyle,Desk Lamp,Nova,SP006,1282.87,1780.67,25,Active
+PR0390,Nova Monitor Model 390,Computing,Monitor,Nova,SP016,3555.12,5664.0,14,Active
+PR0391,Nova Smartwatch Model 391,Electronics,Smartwatch,Nova,SP025,7836.33,10781.81,10,Active
+PR0392,Nova Vacuum Cleaner Model 392,Home Appliances,Vacuum Cleaner,Nova,SP022,3607.25,4687.14,26,Active
+PR0393,Nova Sneakers Model 393,Fashion,Sneakers,Nova,SP012,1661.39,2319.74,12,Active
+PR0394,Nova Fitness Mat Model 394,Lifestyle,Fitness Mat,Nova,SP026,346.76,555.1,16,Active
+PR0395,Nova Webcam Model 395,Computing,Webcam,Nova,SP015,2073.47,2594.25,30,Active
+PR0396,Nova Power Bank Model 396,Electronics,Power Bank,Nova,SP005,2911.57,4609.62,30,Active
+PR0397,Nova Induction Cooktop Model 397,Home Appliances,Induction Cooktop,Nova,SP013,3294.29,5010.63,14,Active
+PR0398,Nova Backpack Model 398,Fashion,Backpack,Nova,SP005,1194.0,1629.16,9,Active
+PR0399,Nova Sunglasses Model 399,Lifestyle,Sunglasses,Nova,SP023,1347.2,1752.65,23,Active
+PR0400,Nova USB Hub Model 400,Computing,USB Hub,Nova,SP003,2743.97,3828.82,17,Active
+PR0401,Astra Smartphone Model 401,Electronics,Smartphone,Astra,SP011,2247.55,3434.42,25,Discontinued
+PR0402,Astra Mixer Grinder Model 402,Home Appliances,Mixer Grinder,Astra,SP014,4120.07,7101.63,26,Active
+PR0403,Astra T-Shirt Model 403,Fashion,T-Shirt,Astra,SP017,2001.55,3155.67,12,Active
+PR0404,Astra Water Bottle Model 404,Lifestyle,Water Bottle,Astra,SP028,588.18,905.92,15,Active
+PR0405,Astra Keyboard Model 405,Computing,Keyboard,Astra,SP003,2162.42,3233.14,13,Discontinued
+PR0406,Astra Earbuds Model 406,Electronics,Earbuds,Astra,SP004,8822.92,15197.28,25,Active
+PR0407,Astra Air Fryer Model 407,Home Appliances,Air Fryer,Astra,SP027,1474.41,1850.14,22,Active
+PR0408,Astra Jeans Model 408,Fashion,Jeans,Astra,SP030,2261.53,3291.75,15,Active
+PR0409,Astra Travel Bag Model 409,Lifestyle,Travel Bag,Astra,SP029,704.0,992.42,16,Active
+PR0410,Astra Mouse Model 410,Computing,Mouse,Astra,SP020,2846.49,4529.03,27,Active
+PR0411,Astra Bluetooth Speaker Model 411,Electronics,Bluetooth Speaker,Astra,SP003,3015.9,4174.04,23,Discontinued
+PR0412,Astra Electric Kettle Model 412,Home Appliances,Electric Kettle,Astra,SP008,1457.59,2513.0,21,Active
+PR0413,Astra Jacket Model 413,Fashion,Jacket,Astra,SP006,1798.11,2612.49,18,Active
+PR0414,Astra Desk Lamp Model 414,Lifestyle,Desk Lamp,Astra,SP019,1417.21,1757.57,8,Active
+PR0415,Astra Monitor Model 415,Computing,Monitor,Astra,SP022,1755.93,3007.39,29,Active
+PR0416,Astra Smartwatch Model 416,Electronics,Smartwatch,Astra,SP013,8700.4,11811.95,20,Active
+PR0417,Astra Vacuum Cleaner Model 417,Home Appliances,Vacuum Cleaner,Astra,SP014,5019.49,7543.98,26,Active
+PR0418,Astra Sneakers Model 418,Fashion,Sneakers,Astra,SP013,1961.79,3016.27,21,Active
+PR0419,Astra Fitness Mat Model 419,Lifestyle,Fitness Mat,Astra,SP002,767.71,1297.83,18,Discontinued
+PR0420,Astra Webcam Model 420,Computing,Webcam,Astra,SP018,3366.4,5428.38,19,Active
+PR0421,Astra Power Bank Model 421,Electronics,Power Bank,Astra,SP004,4639.41,7662.52,16,Active
+PR0422,Astra Induction Cooktop Model 422,Home Appliances,Induction Cooktop,Astra,SP026,5511.71,8232.27,15,Discontinued
+PR0423,Astra Backpack Model 423,Fashion,Backpack,Astra,SP020,1909.32,2858.97,24,Active
+PR0424,Astra Sunglasses Model 424,Lifestyle,Sunglasses,Astra,SP007,771.0,1236.68,29,Active
+PR0425,Astra USB Hub Model 425,Computing,USB Hub,Astra,SP030,1844.49,2258.63,25,Discontinued
+PR0426,Vertex Smartphone Model 426,Electronics,Smartphone,Vertex,SP001,8342.11,10691.03,29,Active
+PR0427,Vertex Mixer Grinder Model 427,Home Appliances,Mixer Grinder,Vertex,SP007,2464.7,3946.44,27,Active
+PR0428,Vertex T-Shirt Model 428,Fashion,T-Shirt,Vertex,SP029,2166.5,3100.28,28,Active
+PR0429,Vertex Water Bottle Model 429,Lifestyle,Water Bottle,Vertex,SP023,1473.67,1903.8,19,Active
+PR0430,Vertex Keyboard Model 430,Computing,Keyboard,Vertex,SP021,2294.42,3058.22,25,Discontinued
+PR0431,Vertex Earbuds Model 431,Electronics,Earbuds,Vertex,SP013,4231.14,6115.56,13,Active
+PR0432,Vertex Air Fryer Model 432,Home Appliances,Air Fryer,Vertex,SP001,1937.98,3322.57,23,Active
+PR0433,Vertex Jeans Model 433,Fashion,Jeans,Vertex,SP020,2255.38,3848.57,28,Active
+PR0434,Vertex Travel Bag Model 434,Lifestyle,Travel Bag,Vertex,SP012,1174.89,1916.66,16,Active
+PR0435,Vertex Mouse Model 435,Computing,Mouse,Vertex,SP022,4476.61,6053.06,21,Active
+PR0436,Vertex Bluetooth Speaker Model 436,Electronics,Bluetooth Speaker,Vertex,SP001,4119.01,5119.39,22,Discontinued
+PR0437,Vertex Electric Kettle Model 437,Home Appliances,Electric Kettle,Vertex,SP017,3310.63,5113.78,11,Active
+PR0438,Vertex Jacket Model 438,Fashion,Jacket,Vertex,SP015,1826.72,2766.81,26,Active
+PR0439,Vertex Desk Lamp Model 439,Lifestyle,Desk Lamp,Vertex,SP026,1260.08,2156.35,22,Active
+PR0440,Vertex Monitor Model 440,Computing,Monitor,Vertex,SP019,2177.17,3604.63,26,Active
+PR0441,Vertex Smartwatch Model 441,Electronics,Smartwatch,Vertex,SP011,2372.09,3572.56,16,Active
+PR0442,Vertex Vacuum Cleaner Model 442,Home Appliances,Vacuum Cleaner,Vertex,SP006,2198.25,2736.64,28,Active
+PR0443,Vertex Sneakers Model 443,Fashion,Sneakers,Vertex,SP016,1773.66,2230.92,18,Active
+PR0444,Vertex Fitness Mat Model 444,Lifestyle,Fitness Mat,Vertex,SP009,574.47,996.97,26,Discontinued
+PR0445,Vertex Webcam Model 445,Computing,Webcam,Vertex,SP013,3700.55,5320.0,11,Active
+PR0446,Vertex Power Bank Model 446,Electronics,Power Bank,Vertex,SP017,4227.95,5940.67,9,Active
+PR0447,Vertex Induction Cooktop Model 447,Home Appliances,Induction Cooktop,Vertex,SP001,1853.22,3207.07,22,Discontinued
+PR0448,Vertex Backpack Model 448,Fashion,Backpack,Vertex,SP018,1906.44,2458.08,29,Active
+PR0449,Vertex Sunglasses Model 449,Lifestyle,Sunglasses,Vertex,SP007,831.21,1227.28,15,Active
+PR0450,Vertex USB Hub Model 450,Computing,USB Hub,Vertex,SP028,1435.35,1853.49,14,Active
+PR0451,Orbit Smartphone Model 451,Electronics,Smartphone,Orbit,SP004,4853.04,7974.76,18,Active
+PR0452,Orbit Mixer Grinder Model 452,Home Appliances,Mixer Grinder,Orbit,SP019,3884.86,6314.05,26,Active
+PR0453,Orbit T-Shirt Model 453,Fashion,T-Shirt,Orbit,SP009,640.85,870.57,21,Active
+PR0454,Orbit Water Bottle Model 454,Lifestyle,Water Bottle,Orbit,SP003,1271.62,2124.92,28,Active
+PR0455,Orbit Keyboard Model 455,Computing,Keyboard,Orbit,SP002,2468.2,3256.05,21,Active
+PR0456,Orbit Earbuds Model 456,Electronics,Earbuds,Orbit,SP027,5379.03,7553.02,29,Discontinued
+PR0457,Orbit Air Fryer Model 457,Home Appliances,Air Fryer,Orbit,SP009,1942.37,2804.47,19,Active
+PR0458,Orbit Jeans Model 458,Fashion,Jeans,Orbit,SP021,2029.54,2528.4,8,Active
+PR0459,Orbit Travel Bag Model 459,Lifestyle,Travel Bag,Orbit,SP008,519.61,835.13,20,Active
+PR0460,Orbit Mouse Model 460,Computing,Mouse,Orbit,SP004,3431.13,4216.23,21,Discontinued
+PR0461,Orbit Bluetooth Speaker Model 461,Electronics,Bluetooth Speaker,Orbit,SP027,3559.26,6148.88,30,Active
+PR0462,Orbit Electric Kettle Model 462,Home Appliances,Electric Kettle,Orbit,SP010,2197.91,3832.42,23,Active
+PR0463,Orbit Jacket Model 463,Fashion,Jacket,Orbit,SP027,1845.75,2946.75,24,Active
+PR0464,Orbit Desk Lamp Model 464,Lifestyle,Desk Lamp,Orbit,SP020,1008.62,1521.19,10,Active
+PR0465,Orbit Monitor Model 465,Computing,Monitor,Orbit,SP012,1394.1,1746.01,19,Active
+PR0466,Orbit Smartwatch Model 466,Electronics,Smartwatch,Orbit,SP009,3333.68,4535.82,14,Active
+PR0467,Orbit Vacuum Cleaner Model 467,Home Appliances,Vacuum Cleaner,Orbit,SP007,2396.25,3703.35,20,Active
+PR0468,Orbit Sneakers Model 468,Fashion,Sneakers,Orbit,SP024,551.29,762.79,11,Active
+PR0469,Orbit Fitness Mat Model 469,Lifestyle,Fitness Mat,Orbit,SP003,623.7,957.64,26,Active
+PR0470,Orbit Webcam Model 470,Computing,Webcam,Orbit,SP006,2684.8,3467.78,16,Active
+PR0471,Orbit Power Bank Model 471,Electronics,Power Bank,Orbit,SP011,8259.96,12445.65,20,Active
+PR0472,Orbit Induction Cooktop Model 472,Home Appliances,Induction Cooktop,Orbit,SP018,6057.11,9625.35,11,Active
+PR0473,Orbit Backpack Model 473,Fashion,Backpack,Orbit,SP006,2198.89,3351.29,20,Discontinued
+PR0474,Orbit Sunglasses Model 474,Lifestyle,Sunglasses,Orbit,SP015,1487.8,2332.47,8,Active
+PR0475,Orbit USB Hub Model 475,Computing,USB Hub,Orbit,SP028,1653.59,2698.82,15,Active
+PR0476,Prime Smartphone Model 476,Electronics,Smartphone,Prime,SP002,8587.43,13460.83,21,Active
+PR0477,Prime Mixer Grinder Model 477,Home Appliances,Mixer Grinder,Prime,SP030,2814.18,4658.26,22,Active
+PR0478,Prime T-Shirt Model 478,Fashion,T-Shirt,Prime,SP002,805.04,1120.75,11,Active
+PR0479,Prime Water Bottle Model 479,Lifestyle,Water Bottle,Prime,SP015,1193.38,2086.13,12,Active
+PR0480,Prime Keyboard Model 480,Computing,Keyboard,Prime,SP020,2584.08,4472.27,10,Active
+PR0481,Prime Earbuds Model 481,Electronics,Earbuds,Prime,SP010,3055.08,4518.92,8,Active
+PR0482,Prime Air Fryer Model 482,Home Appliances,Air Fryer,Prime,SP011,3826.99,6014.66,29,Active
+PR0483,Prime Jeans Model 483,Fashion,Jeans,Prime,SP003,918.89,1516.7,28,Active
+PR0484,Prime Travel Bag Model 484,Lifestyle,Travel Bag,Prime,SP014,1272.66,1949.57,14,Active
+PR0485,Prime Mouse Model 485,Computing,Mouse,Prime,SP027,2833.01,3796.89,17,Active
+PR0486,Prime Bluetooth Speaker Model 486,Electronics,Bluetooth Speaker,Prime,SP025,3970.79,5214.94,21,Active
+PR0487,Prime Electric Kettle Model 487,Home Appliances,Electric Kettle,Prime,SP022,4948.54,8020.87,8,Active
+PR0488,Prime Jacket Model 488,Fashion,Jacket,Prime,SP015,707.13,1009.14,9,Active
+PR0489,Prime Desk Lamp Model 489,Lifestyle,Desk Lamp,Prime,SP008,1538.43,2531.77,11,Active
+PR0490,Prime Monitor Model 490,Computing,Monitor,Prime,SP008,3305.73,5279.25,30,Active
+PR0491,Prime Smartwatch Model 491,Electronics,Smartwatch,Prime,SP030,8229.42,11321.77,22,Active
+PR0492,Prime Vacuum Cleaner Model 492,Home Appliances,Vacuum Cleaner,Prime,SP017,5088.1,6690.0,24,Active
+PR0493,Prime Sneakers Model 493,Fashion,Sneakers,Prime,SP007,791.97,1298.26,21,Active
+PR0494,Prime Fitness Mat Model 494,Lifestyle,Fitness Mat,Prime,SP016,603.56,773.72,8,Active
+PR0495,Prime Webcam Model 495,Computing,Webcam,Prime,SP025,2561.93,4352.55,8,Active
+PR0496,Prime Power Bank Model 496,Electronics,Power Bank,Prime,SP009,3657.49,5935.89,23,Active
+PR0497,Prime Induction Cooktop Model 497,Home Appliances,Induction Cooktop,Prime,SP001,2715.56,4345.64,28,Discontinued
+PR0498,Prime Backpack Model 498,Fashion,Backpack,Prime,SP024,1872.24,3081.02,10,Active
+PR0499,Prime Sunglasses Model 499,Lifestyle,Sunglasses,Prime,SP028,1341.93,2143.75,29,Active
+PR0500,Prime USB Hub Model 500,Computing,USB Hub,Prime,SP015,1943.03,2697.32,26,Active

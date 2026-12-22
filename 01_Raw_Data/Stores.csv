@@ -1,0 +1,21 @@
+﻿StoreID,StoreName,City,Region,OpeningDate
+ST001,RetailNova Mumbai,Mumbai,West,2024-03-15
+ST002,RetailNova Pune,Pune,West,2024-01-13
+ST003,RetailNova Nashik,Nashik,West,2024-04-29
+ST004,RetailNova Nagpur,Nagpur,Central,2024-04-13
+ST005,RetailNova Thane,Thane,West,2024-04-20
+ST006,RetailNova Ahmedabad,Ahmedabad,West,2024-06-24
+ST007,RetailNova Surat,Surat,West,2024-06-02
+ST008,RetailNova Delhi,Delhi,North,2024-04-20
+ST009,RetailNova Jaipur,Jaipur,North,2024-06-25
+ST010,RetailNova Lucknow,Lucknow,North,2024-08-26
+ST011,RetailNova Bengaluru,Bengaluru,South,2024-02-01
+ST012,RetailNova Hyderabad,Hyderabad,South,2024-01-06
+ST013,RetailNova Chennai,Chennai,South,2024-06-30
+ST014,RetailNova Kochi,Kochi,South,2024-05-30
+ST015,RetailNova Kolkata,Kolkata,East,2024-05-25
+ST016,RetailNova Bhubaneswar,Bhubaneswar,East,2024-09-03
+ST017,RetailNova Indore,Indore,Central,2024-12-27
+ST018,RetailNova Bhopal,Bhopal,Central,2024-03-01
+ST019,RetailNova Patna,Patna,East,2024-09-17
+ST020,RetailNova Chandigarh,Chandigarh,North,2024-07-23
